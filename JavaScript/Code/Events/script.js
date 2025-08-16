@@ -97,11 +97,4 @@ document.getElementById('gp').addEventListener('click',function()
 
 
 
-
-// // Event Delegation
-
-//gewkjfg
-
-// dbhjbfjbew
-// // Event Delegation
-// document.getElementById('gp').addEventListener('click', function(event) {
+// saubhagya sahoo
