@@ -1,0 +1,19 @@
+BASIC JS:
+   let,var,const
+   datatypes(numbers - math , string , boolean , undefined , null)
+   operators
+   functions
+   if and switch
+   loops
+   arrays
+   objects
+DOM 
+ASYNC JS
+     -- promise
+     -- API
+     -- async await
+     -- ES6
+     -- BOM
+     -- OOPs
+     -- prototype inheritance
+     -- libraries,Jquery

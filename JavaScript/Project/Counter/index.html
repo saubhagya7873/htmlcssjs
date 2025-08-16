@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="counter">
+        <p id="count">0</p>
+        <div class="buttons">
+            <button onclick="incr()" class="btn">+</button>
+            <button onclick="decr()" class="btn">-</button>
+            <button onclick="reset()" class="btn">Reset</button>
+        </div>
+    </div>
+
+    <button onclick="change()" id="change">Color Change</button>
+
+    <input type="text" placeholder="Enter a Color" id="inp">
+    <button onclick="inputChange()">Button Change</button>
+
+    <button id="changeMode" onclick="changeMode()">Change to Dark</button>
+
+
+    <script src="./script.js"></script>
+</body>
+</html>

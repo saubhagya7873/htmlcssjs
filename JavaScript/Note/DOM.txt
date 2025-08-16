@@ -1,0 +1,35 @@
+Document Object Model: BRowser provides a web API called 'document' which contains total structure and style of the web page.
+Javascript can access, change HTML/CSS by using document object
+   
+   i. DOM selection:
+   you can select html elements in javascript multiple ways. most popular are:
+     a. getElementsByTagName('tag'): it returns an array of all the tag elements from HTML
+     b.getElementsByClassName('class'): it returns an array of all the class named elements from HTML
+     c.getElementById('id'): it selects element with
+     specific Id from HTML.
+     d.querySelector('query'): it is used to select an element based on query but it select only first element that matched the query
+     e.querySelectorAll: it is used to select an element based on Query but it selects all elements which matches the condition
+
+     console.log(document.getElementsByTagName('h1'))
+console.log(document.getElementsByClassName('h'))
+console.log(document.getElementById('heading'))
+console.log(document.querySelector('.h'))
+console.log(document.querySelectorAll(".h"))
+
+
+ ii . Manipulation:
+     a.textContent: textContent is used to access/manipulate the text inside an element
+     b.innerText : innerText is also used to access/manipulate the text inside an element but it also considers CSS
+     c.innerHTML : innerHTML is used to acess/change complete 
+     HTML code
+     d.value : value is used to access/change input values
+     e. classList/className : used to access/change class names
+     f. style: style is used access/change style of an element
+
+iii. DOM creation:
+       DOM creation is used to create HTML elements using DOM.
+       we can use method 'createElement'
+    To attach the element we can use,
+    append: it is used for appending multiple elements
+    appendChild: it is used for appending single element
+
