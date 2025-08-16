@@ -98,4 +98,4 @@ document.getElementById('gp').addEventListener('click',function()
 
 
 
-
+// // Event Delegation
