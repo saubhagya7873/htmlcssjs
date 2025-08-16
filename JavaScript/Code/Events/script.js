@@ -103,3 +103,5 @@ document.getElementById('gp').addEventListener('click',function()
 //gewkjfg
 
 // dbhjbfjbew
+// // Event Delegation
+// document.getElementById('gp').addEventListener('click', function(event) {
